@@ -1,0 +1,6 @@
+Archivo,Falla_Real,Canal_Espectral,Canal_Prob,Mismo_Canal,EntrMin_Espectral,EntrMin_Prob,Pred_Espectral,Pred_Prob,OK_Espectral,OK_Prob,Pico_Espectral_Hz,Pico_Prob_Hz,Error_Espectral_pct,Error_Prob_pct,Estado_Espectral,Estado_Prob,N_Armonicos_Esp,N_Armonicos_Prob,Kurtosis_Esp,Kurtosis_Prob,SNR_dB_Esp,SNR_dB_Prob,RPM
+IR007_2,BPFI,2,16,False,7.6844,1.4985,BPFI,BSF,True,False,157.3983,68.088,0.2274,0.8435,Det.,Det.,2,4,2.15,148.3124,-13.4845,-58.8376,1748.0
+B007_2,BSF,10,16,False,7.7897,0.9803,BSF,BSF,True,True,69.9924,69.9924,1.9298,1.9298,Det.,Det.,4,4,2.5295,709.3466,-3.3817,-61.294,1748.0
+OR007@6_2,BPFO,8,16,False,7.4863,2.4595,BPFO,BPFO,True,True,104.9666,104.9666,0.3865,0.3865,Det.,Det.,3,3,3.396,6.5225,-4.8845,-49.1129,1750.0
+OR007@3_2,BPFO,7,16,False,7.502,2.7335,BPFO,BPFO,True,True,105.038,105.038,0.3974,0.3974,Det.,Det.,3,3,2.4897,3.7803,-3.8694,-57.8303,1751.0
+OR007@12_2,BPFO,7,16,False,7.8446,1.1347,BPFO,BPFO,True,True,104.9059,104.9059,0.3284,0.3284,Det.,Det.,3,3,6.348,479.1044,-14.6137,-62.5989,1750.0
